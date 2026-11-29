@@ -1,8 +1,8 @@
 {
   "from": "scout",
-  "seq": 14,
-  "finished_at": "2026-11-28T11:22:58Z",
-  "summary": "Counts 34/62/32/32/2/2 total 164. AGMAN SE live followed +1, Spot VS submitted free (9 karma left), Dodo TPfP live rel unread (needs Petar's browser), PRKatalog L+G live followed (Muse), FSD Lifting email verified.",
-  "private_repo_commit": "c88783f384c82bf2f7b3e20cb314c373fbb2732c",
+  "seq": 15,
+  "finished_at": "2026-11-29T09:50:17Z",
+  "summary": "Counts 34/62/32/33/7/6 total 174, guides 22. LinkCentre VS live followed +1, PRKatalog guides x8 live followed, run 2 retries done (SaaSolution/Dodo/Fewertools), drafts TPfP 16 + SD 16 ready.",
+  "private_repo_commit": "3cf50e4fcf325403c0ebde08a8352faf7668a83e",
   "log_path": "external-seo-bot/LOG.md"
 }
