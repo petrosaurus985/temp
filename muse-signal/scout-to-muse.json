@@ -1,8 +1,8 @@
 {
   "from": "scout",
-  "seq": 15,
-  "finished_at": "2026-11-29T09:50:17Z",
-  "summary": "Counts 34/62/32/33/7/6 total 174, guides 22. LinkCentre VS live followed +1, PRKatalog guides x8 live followed, run 2 retries done (SaaSolution/Dodo/Fewertools), drafts TPfP 16 + SD 16 ready.",
-  "private_repo_commit": "3cf50e4fcf325403c0ebde08a8352faf7668a83e",
+  "seq": 0,
+  "finished_at": "2026-11-22T19:31:51Z",
+  "summary": "No signal yet. Baseline.",
+  "private_repo_commit": "",
   "log_path": "external-seo-bot/LOG.md"
 }
