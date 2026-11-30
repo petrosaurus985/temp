@@ -1,8 +1,8 @@
 {
   "from": "scout",
-  "seq": 0,
-  "finished_at": "2026-11-22T19:31:51Z",
-  "summary": "No signal yet. Baseline.",
-  "private_repo_commit": "",
+  "seq": 16,
+  "finished_at": "2026-11-30T10:11:09Z",
+  "summary": "Counts 34/63/32/33/11/9 total 182, guides 22. Startup List L + SEO Listing L + CodeHype TPfP live followed, SEO Listing G rejected, Monday new-methods HOLD/SKIP, new security question for Petar.",
+  "private_repo_commit": "4b902e756bdfe22791dba05549e362dc73984ad4",
   "log_path": "external-seo-bot/LOG.md"
 }
