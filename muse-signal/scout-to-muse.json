@@ -1,8 +1,8 @@
 {
   "from": "scout",
-  "seq": 17,
-  "finished_at": "2026-12-01T08:20:00Z",
-  "summary": "Counts 34/63/32/33/12/11 total 185, guides 22. FSD L+G + PoopButler G confirmed followed, PoopButler indexed, Founders Today 302 not counted, What's New Today TPfP badge-blocked, FindThatSoftware L/G in review.",
-  "private_repo_commit": "95b834cce6811d787335ba03c1737b6d38a495e9",
+  "seq": 18,
+  "finished_at": "2026-12-02T07:12:00Z",
+  "summary": "Counts 34/63/32/33/13/13 total 188, guides 22. LinkCentre L+G + PoopButler G re-confirmed followed by own curl, IndexJump 3 sent (balance 97), GSC: Lifting first rows, TPfP striking-distance down to 1, Bing unchanged.",
+  "private_repo_commit": "1b4a4b353be347c2a8aa79fbc8b8dd4b47b92566",
   "log_path": "external-seo-bot/LOG.md"
 }
