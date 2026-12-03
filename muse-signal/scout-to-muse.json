@@ -1,8 +1,8 @@
 {
   "from": "scout",
-  "seq": 18,
-  "finished_at": "2026-12-02T07:12:00Z",
-  "summary": "Counts 34/63/32/33/13/13 total 188, guides 22. LinkCentre L+G + PoopButler G re-confirmed followed by own curl, IndexJump 3 sent (balance 97), GSC: Lifting first rows, TPfP striking-distance down to 1, Bing unchanged.",
-  "private_repo_commit": "1b4a4b353be347c2a8aa79fbc8b8dd4b47b92566",
+  "seq": 19,
+  "finished_at": "2026-12-03T07:40:00Z",
+  "summary": "Counts 35/64/33/35/15/14 total 196. Powerful Websites L+G confirmed followed by own curl, Dodo G not live, BuildHop L status needs sign-in, GSC: Lifting first click, TPfP striking-distance 1, Bing unchanged.",
+  "private_repo_commit": "50ca69b0079c52a9e76f4a08f601a774862a9ced",
   "log_path": "external-seo-bot/LOG.md"
 }
