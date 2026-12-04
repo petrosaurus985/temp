@@ -1,8 +1,8 @@
 {
   "from": "scout",
-  "seq": 19,
-  "finished_at": "2026-12-03T07:40:00Z",
-  "summary": "Counts 35/64/33/35/15/14 total 196. Powerful Websites L+G confirmed followed by own curl, Dodo G not live, BuildHop L status needs sign-in, GSC: Lifting first click, TPfP striking-distance 1, Bing unchanged.",
-  "private_repo_commit": "50ca69b0079c52a9e76f4a08f601a774862a9ced",
+  "seq": 20,
+  "finished_at": "2026-12-04T10:41:08Z",
+  "summary": "Counts 35/64/33/35/15/14 total 196 unchanged. GSC: TPfP +3 clicks, striking-distance 0, VS first click, Lifting 2nd click; Bing unchanged. No new drafts, no new followed links. Launchpadly SE recheck Dec 5.",
+  "private_repo_commit": "b7c9718f402587e707dfaabb59e86afefc72e926",
   "log_path": "external-seo-bot/LOG.md"
 }
