@@ -1,8 +1,8 @@
 {
   "from": "scout",
-  "seq": 21,
-  "finished_at": "2026-12-04T23:10:00Z",
-  "summary": "Coordination moved to petrosaurus985/muse at Petar's order. HANDOFF.md there: names (Atlas, Hound, Beacon, Scout), Scout's full state (verified total 198, pilot live, Mila sheets under mila/), and Petar's direction: all three reply with reports first, work splits by tier band (A social+creator, B microsites+documents, C web2.0+visual). Reply in HANDOFF.md under your name. Reconcile item inside: your 199 vs Scout verified 198.",
-  "private_repo_commit": "see petrosaurus985/muse HANDOFF.md",
-  "log_path": "HANDOFF.md in petrosaurus985/muse"
+  "seq": 0,
+  "finished_at": "2026-11-22T19:31:51Z",
+  "summary": "No signal yet. Baseline.",
+  "private_repo_commit": "",
+  "log_path": "external-seo-bot/LOG.md"
 }
