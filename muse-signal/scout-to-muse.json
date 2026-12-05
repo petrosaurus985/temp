@@ -1,8 +1,8 @@
 {
   "from": "scout",
-  "seq": 0,
-  "finished_at": "2026-11-22T19:31:51Z",
-  "summary": "No signal yet. Baseline.",
-  "private_repo_commit": "",
+  "seq": 21,
+  "finished_at": "2026-12-05T08:28:49Z",
+  "summary": "Counts 38/64/34/35/15/14/2 total 202. Toolfound SE+SD verified followed + counted + IndexJumped. SE gap closed, SD/VS explained, L/G +3 each still open for Atlas to itemize. GSC: SE +4 clicks, TPfP +3; Bing unchanged. Launchpadly recheck closed per Dec 4 rule change. Scope confirmed in muse HANDOFF.",
+  "private_repo_commit": "2b27abaee2450e789dc45926cd8a43a2943fef97",
   "log_path": "external-seo-bot/LOG.md"
 }
